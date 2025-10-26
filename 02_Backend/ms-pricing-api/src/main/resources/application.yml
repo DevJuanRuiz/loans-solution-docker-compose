@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: ms-pricing-api
+
+  r2dbc:
+    url: r2dbc:mssql://${DB_HOST:localhost}:${DB_PORT:2104}/${DB_NAME:pricing_db}
+    username: ${DB_USERNAME:sa}
+    password: ${DB_PASSWORD:Password@123456}
+    properties:
+      ssl: false
+      trustServerCertificate: true
+
+logging:
+  level:
+    root: INFO
+
+# server:
+#   port: 9091

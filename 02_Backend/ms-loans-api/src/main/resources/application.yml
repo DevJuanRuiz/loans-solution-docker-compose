@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: ms-loans-api
+
+  r2dbc:
+    url: r2dbc:mssql://${DB_HOST:localhost}:${DB_PORT:2104}/${DB_NAME:loans_db}
+    username: ${DB_USERNAME:sa}
+    password: ${DB_PASSWORD:Password@123456}
+    properties:
+      ssl: false
+      trustServerCertificate: true
+
+webclient:
+  pricing:
+    base-url: ${PRICING_BASE_URL:http://localhost:9091/pricing}
+
+logging:
+  level:
+    root: INFO
+
+# server:
+#   port: 9092
